@@ -1,10 +1,10 @@
 ### 1.post api/login 登陆
 
-`//P:
+```//P:
 {
 	"username":"***",
 	"password":"***"
-}
+}```
 //R:
 {
 	"result":"ok",
