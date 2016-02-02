@@ -1,8 +1,7 @@
---------------------
+---
 部分参数说明：
 role:ENUM("student","parents","admin")
 username,password 不可为空
-----------------
 ### 1.post api/login 登陆
 
 ```
@@ -18,4 +17,3 @@ R:
 	"name":"lu",
 	"role":"student" 
 }
-```
