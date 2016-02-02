@@ -1,6 +1,5 @@
 # 选课系统文档 
 
-###  本系统使用beego实现相关api
 
 ### 目录：
 1. [账户相关(注册,改密码等)](https://github.com/SHP00001/selectcourse/wiki/%E8%B4%A6%E6%88%B7%E7%9B%B8%E5%85%B3)
