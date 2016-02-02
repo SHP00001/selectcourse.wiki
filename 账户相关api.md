@@ -8,6 +8,6 @@ R:
 `{
 	"result":"ok",
 	"userid"：123,
-	"name":"lu"
-	"role":"student", //student or parents or admin
+	"name":"lu",
+	"role":"student"
 }`
