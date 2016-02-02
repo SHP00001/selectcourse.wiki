@@ -39,3 +39,16 @@ R:
 	"role":"student", //student or parents or admin
 }
 ```
+###3.put api/password 改密码
+```
+P:
+{
+	"userid":123,
+	"oldpassword":"**",
+	"newpassword":"**",
+}
+R:
+{
+	"result":"ok"
+}
+```
